@@ -14,28 +14,28 @@ start() {
     # 首次启动 / sysupgrade -n 时才格式化 overlay
     # ==============================================
     if [ ! -f "$OVERLAY_MARKER" ]; then
-        echo "【overlay】首次初始化，格式化 /dev/mmcblk0p17"
+        echo "【overlay】首次初始化，格式化 /dev/mmcblk0p16"
         
-        umount /dev/mmcblk0p17 2>/dev/null
-        mkfs.ext4 -F -L overlay /dev/mmcblk0p17
+        umount /dev/mmcblk0p16 2>/dev/null
+        mkfs.ext4 -F -L overlay /dev/mmcblk0p16
         mkdir -p /overlay
-        mount /dev/mmcblk0p17 /overlay
+        mount /dev/mmcblk0p16 /overlay
         touch "$OVERLAY_MARKER"
     else
         echo "【overlay】正常挂载"
         mkdir -p /overlay
-        mount /dev/mmcblk0p17 /overlay 2>/dev/null
+        mount /dev/mmcblk0p16 /overlay 2>/dev/null
     fi
 
     # ==============================================
     # 首次启动才格式化 swap（以后只启用）
     # ==============================================
     if [ ! -f "$SWAP_MARKER" ]; then
-        echo "【swap】首次初始化，格式化 /dev/mmcblk0p19"
+        echo "【swap】首次初始化，格式化 /dev/mmcblk0p17"
         
-        swapoff /dev/mmcblk0p19 2>/dev/null
-        mkswap -L swap /dev/mmcblk0p19
-        swapon /dev/mmcblk0p19
+        swapoff /dev/mmcblk0p17 2>/dev/null
+        mkswap -L swap /dev/mmcblk0p17
+        swapon /dev/mmcblk0p17
         touch "$SWAP_MARKER"
     fi
 
@@ -44,7 +44,7 @@ start() {
 }
 
 stop() {
-    swapoff /dev/mmcblk0p19 2>/dev/null
+    swapoff /dev/mmcblk0p17 2>/dev/null
     umount /mnt/samba 2>/dev/null
     umount /overlay 2>/dev/null
     return 0
