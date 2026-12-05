@@ -17,7 +17,7 @@ start() {
         echo "【overlay】首次初始化，格式化 /dev/mmcblk0p16"
         
         umount /dev/mmcblk0p16 2>/dev/null
-        mkfs.f2fs -F -L overlay /dev/mmcblk0p16
+        mkfs.f2fs -f -l overlay /dev/mmcblk0p16
         mkdir -p /overlay
         mount /dev/mmcblk0p16 /overlay
         touch "$OVERLAY_MARKER"
