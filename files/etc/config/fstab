@@ -11,7 +11,7 @@ config mount
 	option target '/overlay'
 	option device '/dev/mmcblk0p16'
 	option enabled '1'
-	option fstype 'ext4'
+	option fstype 'f2fs'
 	option options 'rw,sync'
 	option enabled_fsck '1'
 
