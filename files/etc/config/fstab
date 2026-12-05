@@ -12,8 +12,8 @@ config mount
 	option device '/dev/mmcblk0p16'
 	option enabled '1'
 	option fstype 'f2fs'
-	option options 'rw,sync'
-	option enabled_fsck '1'
+	option options 'rw,noatime'
+	option enabled_fsck '0'
 
 # 2. samba 数据分区 (55G)
 # config mount
