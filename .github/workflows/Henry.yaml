@@ -417,13 +417,9 @@ jobs:
             - **Target:** [JDCloud RE-CS-03 后羿/哪吒 IPQ50xx]
             - **Configuration:** [`${{ env.CONFIG_FILE }}`](${{ env.CONFIG_FILE }})
 
-            ### 📦 插件说明（全部预装内置固件，刷机直接使用，附带离线APK备份）
-            - Passwall2 全套 (OpenSSL 3.0)
-            - OpenClash 全套 (OpenSSL 3.0)
+            ### 📦 插件说明（未预装内置固件）
             - Argon 主题 + 配置面板
-            - OpenAppFilter(OAF) 七层DPI应用管控过滤
-            - Docker CE + Dockerman可视化面板（默认数据目录/mnt/samba/docker）
-
+            
             ### 📋 Notes
             - Automated build triggered by ${{ github.event_name }}
             - Previous releases are automatically cleaned up (keeping latest 5)
