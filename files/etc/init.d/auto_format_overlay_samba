@@ -1,5 +1,5 @@
 #!/bin/sh /etc/rc.common
-START=8
+START=20
 STOP=99
 
 start() {
