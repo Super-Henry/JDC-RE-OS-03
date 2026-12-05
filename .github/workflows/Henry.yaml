@@ -193,16 +193,16 @@ jobs:
           #echo "CONFIG_PACKAGE_libcap=y" >> .config
           #echo "CONFIG_PACKAGE_libstdcpp=y" >> .config
 
-          #echo "" >> .config
-          #echo "# DNS 配置" >> .config
-          #echo "CONFIG_PACKAGE_dnsmasq-full=y" >> .config
-          #echo "CONFIG_PACKAGE_dnsmasq=n" >> .config
+          echo "" >> .config
+          echo "# DNS 配置" >> .config
+          echo "CONFIG_PACKAGE_dnsmasq-full=y" >> .config
+          echo "CONFIG_PACKAGE_dnsmasq=n" >> .config
 
-          #echo "" >> .config
-          #echo "# WEB挂载点" >> .config
-          #echo "CONFIG_PACKAGE_luci-mod-system=y" >> .config
-          #echo "CONFIG_PACKAGE_luci-mod-system-mountpoints=y" >> .config
-          #echo "CONFIG_PACKAGE_block-mount=y" >> .config
+          echo "" >> .config
+          echo "# WEB挂载点" >> .config
+          echo "CONFIG_PACKAGE_luci-mod-system=y" >> .config
+          echo "CONFIG_PACKAGE_luci-mod-system-mountpoints=y" >> .config
+          echo "CONFIG_PACKAGE_block-mount=y" >> .config
 
           # ====================== Docker 完整编译配置开始 =====================
           #echo "" >> .config
